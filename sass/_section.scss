@@ -1,0 +1,83 @@
+.first{
+    .firstcost{
+        width: 333px;
+height: 913px;
+top: 2px;
+opacity: 1;
+border-radius: 10px;
+border-right-width: 1.1px;
+background: #010218;
+padding-left: 20px;
+padding-top: 7px;
+padding-bottom: 59px;
+display: flex;
+flex-direction: column;
+gap: 60px;
+    }
+    .type{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+.true{
+    display: flex;
+    flex-direction: column;
+    gap:32px ;
+}
+  .cards{
+        display: flex;
+        align-items: center;
+        gap: 20px;
+        .card{
+            background-color: #000312;
+            .cardimg{
+                img{
+                    border-top-right-radius: 16px;
+border-top-left-radius: 16px;
+                }
+            }
+   .cardtext{
+    top: 218.66px;
+opacity: 1;
+border-right-width: 1px;
+border-bottom-width: 1px;
+border-left-width: 1px;
+border-bottom-right-radius: 16px;
+border-bottom-left-radius: 16px;
+width: 333px;
+height: 214.47999572753906px;
+            border-width: 0px, 1px, 1px, 1px;
+border-style: solid;
+border-color: #E9E9E9;
+padding: 16px 20px;
+display: flex;
+flex-direction: column;
+gap: 10px;
+.h2{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+   }
+        }
+    }
+    display: flex;
+    padding: 74px 70px;
+    gap: 27px;
+    .firstcard{
+        display: flex;
+        flex-direction: column;
+        gap: 48px;
+    }
+}
+.eight{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    padding: 30px 50px;
+    .card{
+        display: flex;
+        flex-direction: column;
+        gap: 25px;
+    }
+}
